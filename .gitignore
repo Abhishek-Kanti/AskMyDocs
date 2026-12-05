@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (API keys / secrets)
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local runtime storage (ChromaDB, uploaded PDFs, document registry, local PDFs)
+backend/storage/chroma_db/
+backend/storage/uploads/
+backend/storage/documents.json
+backend/storage/*.pdf
+
+# IDE & editor settings
+.vscode/
+.idea/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
